@@ -53,25 +53,6 @@ section{padding:clamp(56px,8vw,104px) 0}.dark{background:var(--forest);color:var
 .hero h1 em{font-style:italic;color:var(--gold-2)}
 .hero p{max-width:46ch;font-size:clamp(17px,1.6vw,20px);margin:26px 0 34px;opacity:.94}
 .hero .row{display:flex;gap:14px;flex-wrap:wrap}
-/* critters */
-.critters{position:absolute;right:clamp(0px,2vw,40px);top:0;width:clamp(300px,36vw,520px);pointer-events:none;filter:drop-shadow(0 10px 18px rgba(0,0,0,.4));z-index:1}
-.critters *{transform-box:view-box}
-.swing{transform-origin:300px 66px;animation:swing 6s ease-in-out infinite}
-@keyframes swing{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(5deg)}}
-.blink{transform-box:fill-box!important;transform-origin:center;animation:blink 5s infinite}
-.blink.t{animation-duration:4.2s;animation-delay:1.3s}
-@keyframes blink{0%,90%,100%{transform:scaleY(1)}93%{transform:scaleY(.1)}96%{transform:scaleY(1)}}
-.vine{transform-origin:0 0;animation:vine 7s ease-in-out infinite}.vine.b{animation-delay:-3s}
-@keyframes vine{0%,100%{transform:skewX(0deg)}50%{transform:skewX(3deg)}}
-.toucan{animation:hop 7s ease-in-out infinite}
-@keyframes hop{0%,78%,92%,100%{transform:translateY(0)}84%{transform:translateY(-14px)}}
-.thead{transform-origin:432px 378px;animation:bob 4s ease-in-out infinite}
-@keyframes bob{0%,55%,100%{transform:rotate(0)}65%{transform:rotate(-10deg)}75%{transform:rotate(5deg)}85%{transform:rotate(-3deg)}}
-.ttail{transform-origin:452px 452px;animation:tail 3.5s ease-in-out infinite}
-@keyframes tail{0%,70%,100%{transform:rotate(0)}80%{transform:rotate(7deg)}90%{transform:rotate(-3deg)}}
-.sleaf{transform-origin:center;transform-box:fill-box!important;animation:leaf 5s ease-in-out infinite}
-@keyframes leaf{0%,100%{transform:rotate(0)}50%{transform:rotate(8deg)}}
-@media(max-width:760px){.critters{position:relative;display:block;width:min(320px,86%);margin:-10px auto 0;right:auto}}
 .issue{position:absolute;right:clamp(18px,4vw,44px);top:clamp(70px,11vw,150px);writing-mode:vertical-rl;font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold-2)}
 @media(max-width:700px){.issue{display:none}}
 .rise{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}.rise.d2{animation-delay:.12s}.rise.d3{animation-delay:.24s}
@@ -79,56 +60,13 @@ section{padding:clamp(56px,8vw,104px) 0}.dark{background:var(--forest);color:var
 </style>
 <section class="hero" id="home">
 <img class="bg" src="img/hero.jpg" alt="Hot springs in the rainforest at dusk with Arenal Volcano behind"><div class="shade"></div>
+<div class="issue">Pacific coast · Arenal volcano · 20 residences</div>
 <div class="wrap">
 <div class="eyebrow rise">Homes for sale in Costa Rica</div>
 <h1 class="rise d2">Find your place in <em>Costa Rica</em></h1>
 <p class="rise d3">A curated collection of ocean-view villas, beach condos and volcano-view homes, selected for U.S. buyers and shown to you in person when you are ready to visit.</p>
 <div class="row rise d3"><a class="btn solid" href="#catalog">Browse the catalog</a><a class="btn" href="#tour">Plan your property tour</a></div>
-</div><svg class="critters" viewBox="0 0 520 560" aria-hidden="true" focusable="false">
-<g class="vine"><path d="M196 70 C186 110 206 150 194 190 C186 220 198 245 192 268" fill="none" stroke="#4f8f5c" stroke-width="3.5" stroke-linecap="round"/><ellipse cx="200" cy="140" rx="9" ry="5" fill="#5ea36a" transform="rotate(30 200 140)"/><ellipse cx="189" cy="205" rx="9" ry="5" fill="#4f8f5c" transform="rotate(-30 189 205)"/></g>
-<g class="vine b"><path d="M452 60 C462 100 444 140 456 180 C464 210 452 232 458 252" fill="none" stroke="#5ea36a" stroke-width="3" stroke-linecap="round"/><ellipse cx="450" cy="120" rx="8" ry="4.5" fill="#6fb37a" transform="rotate(-25 450 120)"/><ellipse cx="459" cy="190" rx="8" ry="4.5" fill="#4f8f5c" transform="rotate(25 459 190)"/></g>
-<path d="M130 74 C220 50 320 84 420 62 C460 54 500 58 530 50" fill="none" stroke="#4a3423" stroke-width="17" stroke-linecap="round"/>
-<path d="M150 70 C200 60 240 66 260 70" fill="none" stroke="#6b4c33" stroke-width="4" stroke-linecap="round" opacity=".7"/>
-<g fill="#3f7d4e"><ellipse class="sleaf" cx="140" cy="60" rx="22" ry="10" transform="rotate(-25 140 60)"/><ellipse class="sleaf" cx="160" cy="88" rx="20" ry="9" fill="#5ea36a" transform="rotate(25 160 88)"/><ellipse class="sleaf" cx="470" cy="44" rx="22" ry="10" fill="#5ea36a" transform="rotate(-15 470 44)"/><ellipse class="sleaf" cx="500" cy="74" rx="20" ry="9" transform="rotate(30 500 74)"/><ellipse cx="380" cy="56" rx="16" ry="7" fill="#6fb37a" transform="rotate(-20 380 56)"/></g>
-<g class="swing">
- <path d="M275 66 C272 100 276 120 282 150" fill="none" stroke="#9a7655" stroke-width="24" stroke-linecap="round"/>
- <path d="M325 66 C328 100 324 120 318 150" fill="none" stroke="#9a7655" stroke-width="24" stroke-linecap="round"/>
- <g fill="none" stroke="#2e2219" stroke-width="3.2" stroke-linecap="round"><path d="M266 70 q-2 -12 6 -16"/><path d="M273 72 q0 -13 8 -16"/><path d="M280 72 q2 -12 9 -14"/><path d="M334 70 q2 -12 -6 -16"/><path d="M327 72 q0 -13 -8 -16"/><path d="M320 72 q-2 -12 -9 -14"/></g>
- <ellipse cx="300" cy="212" rx="60" ry="72" fill="#9a7655"/>
- <ellipse cx="300" cy="226" rx="40" ry="50" fill="#d8c09a"/>
- <ellipse cx="274" cy="282" rx="17" ry="26" fill="#9a7655"/><ellipse cx="326" cy="282" rx="17" ry="26" fill="#9a7655"/>
- <g fill="none" stroke="#2e2219" stroke-width="2.8" stroke-linecap="round"><path d="M268 302 q0 9 -4 13"/><path d="M276 304 q0 9 -3 13"/><path d="M324 304 q0 9 3 13"/><path d="M332 302 q0 9 4 13"/></g>
- <circle cx="300" cy="142" r="46" fill="#9a7655"/>
- <path d="M266 112 q8 -14 18 -10 q6 -12 16 -8 q10 -10 18 2 q12 -2 14 12" fill="#8a6849"/>
- <ellipse cx="300" cy="150" rx="36" ry="30" fill="#f1e3c6"/>
- <ellipse cx="284" cy="146" rx="14" ry="8.5" fill="#5b4330" transform="rotate(-22 284 146)"/>
- <ellipse cx="316" cy="146" rx="14" ry="8.5" fill="#5b4330" transform="rotate(22 316 146)"/>
- <g class="blink"><circle cx="286" cy="146" r="4.8" fill="#16120e"/><circle cx="314" cy="146" r="4.8" fill="#16120e"/><circle cx="287.6" cy="144.4" r="1.6" fill="#fff"/><circle cx="315.6" cy="144.4" r="1.6" fill="#fff"/></g>
- <ellipse cx="300" cy="159" rx="7.5" ry="5.2" fill="#3a2a1e"/>
- <path d="M290 167 Q300 176 310 167" fill="none" stroke="#3a2a1e" stroke-width="2.6" stroke-linecap="round"/>
- <circle cx="276" cy="163" r="6.5" fill="#e9a08f" opacity=".7"/><circle cx="324" cy="163" r="6.5" fill="#e9a08f" opacity=".7"/>
-</g>
-<path d="M530 486 C470 474 410 492 340 476 C318 471 302 476 288 486" fill="none" stroke="#4a3423" stroke-width="15" stroke-linecap="round"/>
-<g fill="#3f7d4e"><ellipse class="sleaf" cx="300" cy="470" rx="20" ry="9" fill="#5ea36a" transform="rotate(-30 300 470)"/><ellipse class="sleaf" cx="292" cy="500" rx="18" ry="8" transform="rotate(25 292 500)"/><ellipse class="sleaf" cx="505" cy="470" rx="20" ry="9" transform="rotate(20 505 470)"/></g>
-<g class="toucan">
- <g class="ttail"><path d="M446 440 C452 480 462 510 474 538 L492 532 C482 504 474 474 466 436 Z" fill="#161616" stroke="rgba(247,242,231,.55)" stroke-width="2"/></g>
- <ellipse cx="446" cy="412" rx="36" ry="52" fill="#161616" stroke="rgba(247,242,231,.55)" stroke-width="2" transform="rotate(12 446 412)"/>
- <path d="M452 380 C472 400 474 440 458 462" fill="none" stroke="#2c2c2c" stroke-width="6" stroke-linecap="round"/>
- <ellipse cx="440" cy="458" rx="12" ry="7" fill="#d9443a"/>
- <g stroke="#8a8a8a" stroke-width="3.5" stroke-linecap="round" fill="none"><path d="M432 466 l-3 14 m3 -14 l4 14"/><path d="M450 466 l-2 14 m2 -14 l5 14"/></g>
- <g class="thead">
-  <ellipse cx="424" cy="392" rx="21" ry="26" fill="#fff4dc"/><ellipse cx="423" cy="394" rx="16" ry="21" fill="#f8d46a"/>
-  <circle cx="430" cy="356" r="26" fill="#161616" stroke="rgba(247,242,231,.55)" stroke-width="2"/>
-  <path d="M412 346 C388 330 352 334 330 362 C356 370 392 372 414 366 Z" fill="#f39a2b"/>
-  <path d="M412 346 C388 330 352 334 330 362 C350 352 382 348 412 352 Z" fill="#fbc444"/>
-  <path d="M338 352 C334 356 331 359 330 362 C336 364 342 365 347 365 C344 360 341 356 338 352 Z" fill="#161616"/>
-  <path d="M414 357 C392 358 360 360 340 363" fill="none" stroke="#c76a16" stroke-width="1.8" stroke-linecap="round"/>
-  <circle cx="420" cy="350" r="9.5" fill="#62bfe0"/>
-  <g class="blink t"><circle cx="420" cy="350" r="4.6" fill="#111"/><circle cx="421.6" cy="348.4" r="1.5" fill="#fff"/></g>
- </g>
-</g>
-</svg>
-</section>
+</div></section>
 
 <style>
 .welcome .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,6vw,80px);align-items:center}
