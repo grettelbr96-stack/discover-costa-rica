@@ -69,6 +69,9 @@ section{padding:clamp(56px,8vw,104px) 0}.dark{background:var(--forest);color:var
 </div></section>
 
 <style>
+.pwrap{position:relative}
+.sloth{position:absolute;left:clamp(-74px,-5vw,-10px);top:clamp(-90px,-6.4vw,-52px);width:clamp(96px,10.5vw,140px);height:auto;z-index:2;pointer-events:none;transform-origin:58% 5%;animation:sswing 7s ease-in-out infinite;filter:drop-shadow(0 10px 14px rgba(22,48,31,.28))}
+@keyframes sswing{0%,100%{transform:rotate(-2.5deg)}50%{transform:rotate(2.5deg)}}
 .welcome .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,6vw,80px);align-items:center}
 .portrait{aspect-ratio:4/5;background:var(--forest);position:relative;display:grid;place-items:center;overflow:hidden}
 .portrait::after{content:"";position:absolute;inset:12px;border:1px solid var(--gold);pointer-events:none}
@@ -79,7 +82,7 @@ section{padding:clamp(56px,8vw,104px) 0}.dark{background:var(--forest);color:var
 @media(max-width:760px){.welcome .wrap{grid-template-columns:1fr}.portrait{max-width:340px}}
 </style>
 <section class="welcome" id="meet-grettel"><div class="wrap">
-<div class="portrait" id="portrait"><div class="mono">GB</div></div>
+<div class="pwrap"><div class="portrait" id="portrait"><div class="mono">GB</div></div><img class="sloth" src="img/sloth.webp" alt="" width="420" height="540"></div>
 <div><div class="eyebrow">Meet Grettel</div>
 <h2>Welcome. I'm glad <em>you're here.</em></h2>
 <p>I'm Grettel Barrantes, and I help U.S. buyers find a home in Costa Rica. I start by listening: how you want to live, what you want to spend, and whether you picture the ocean or the volcano from your terrace.</p>
@@ -91,6 +94,10 @@ section{padding:clamp(56px,8vw,104px) 0}.dark{background:var(--forest);color:var
 
 <style>
 .coll h2{font-size:clamp(34px,4.6vw,58px);margin:12px 0 38px}
+.duo{position:relative}
+.toucan{--tw:clamp(118px,13vw,190px);position:absolute;right:5%;top:calc(var(--tw) * -0.78);width:var(--tw);height:auto;z-index:2;pointer-events:none;transform-origin:62% 74%;animation:tbob 6s ease-in-out infinite;filter:drop-shadow(0 10px 14px rgba(0,0,0,.35))}
+@media(max-width:760px){.coll h2{margin-bottom:100px}.toucan{right:3%}.sloth{left:-6px}}
+@keyframes tbob{0%,58%,100%{transform:none}66%{transform:rotate(-4deg)}74%{transform:rotate(2deg)}82%{transform:translateY(-8px)}88%{transform:none}}
 .duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
 .panel{position:relative;min-height:clamp(300px,38vw,470px);padding:clamp(22px,3vw,40px);display:flex;flex-direction:column;justify-content:flex-end;text-decoration:none;color:var(--ivory);overflow:hidden;border:1px solid rgba(184,150,78,.5);text-align:left;background:var(--forest-2)}
 .panel img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
@@ -105,7 +112,7 @@ section{padding:clamp(56px,8vw,104px) 0}.dark{background:var(--forest);color:var
 </style>
 <section class="coll dark" id="collections"><div class="wrap">
 <div class="eyebrow">Two collections</div><h2>Ocean or volcano?</h2>
-<div class="duo">
+<div class="duo"><img class="toucan" src="img/toucan.webp" alt="" width="460" height="502">
 <button class="panel" data-group="Beach"><img src="img/beach.jpg" alt="Turquoise bay and forested coast seen from above" loading="lazy"><span class="shade"></span><span class="num">N° 1</span><h3>Beach Properties</h3><p>Quepos and Manuel Antonio, Uvita, Dominical, Ojochal, Jacó, Sámara, Flamingo and Playas del Coco.</p><span class="go"><span data-count="Beach">10</span> residences →</span></button>
 <button class="panel" data-group="La Fortuna &amp; Arenal"><img src="img/arenal.jpg" alt="Waterfall dropping into a blue pool in the rainforest" loading="lazy"><span class="shade"></span><span class="num">N° 2</span><h3>La Fortuna &amp; Arenal</h3><p>La Fortuna, El Castillo, Nuevo Arenal and the shores of Lake Arenal, under the volcano.</p><span class="go"><span data-count="La Fortuna &amp; Arenal">10</span> residences →</span></button>
 </div></div></section>
